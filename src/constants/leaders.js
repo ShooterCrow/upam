@@ -280,13 +280,13 @@ export const directors = [
     image:
       "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1794395881/download_ly2ok0.jpg",
   },
-  // {
-  //   id: 31,
-  //   name: "__ __",
-  //   title: "Secretary General of Legal Affairs - Malawi",
-  //   image:
-  //     "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1795351743/image_c36d7a9c_pal4vt.jpg",
-  // },
+  {
+    id: 31,
+    name: "Sharon Rose Mbuna",
+    title: "Secretary General of Legal Affairs - Malawi",
+    image:
+      "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1795351743/image_c36d7a9c_pal4vt.jpg",
+  },
   {
     id: 32,
     name: "Elizabeth Samakande",
