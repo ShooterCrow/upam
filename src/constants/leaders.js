@@ -80,6 +80,12 @@ export const globalExecutive = [
       title: "Global Secretary of ICT",
       image: "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1793963662/hamid_g50myr.png"
   },
+  {
+      id: 14,
+      name: "Ododo I Sampson",
+      title: "Global Director Sales & Marketing",
+      image: "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1795949648/download_pwp6kw.jpg"
+  },
   // {
   //     id: 14,
   //     name: "Prisca Iweobi",
@@ -101,6 +107,13 @@ export const globalExecutive = [
 ];
 
 export const nationalRepresentatives = [
+  {
+    id: 17,
+    name: "Nagh Anwi",
+    title: "Vice Speaker - House of National Representatives",
+    image:
+      "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1795622643/image_50eb01b_lfxfle.jpg",
+  },
   {
     id: 17,
     name: "Rachel Eleojo Sunday",
@@ -287,6 +300,25 @@ export const directors = [
     title: "Assistant Secretary General - Nigeria",
     image:
       "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1795622643/image_35e69a18_h6ta1f.jpg",
+  },
+  {
+    id: 32,
+    name: "Army Diepreye Success",
+    title: "National Secretary - Health",
+    image:
+      "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1795949666/download_rgfcjn.jpg",
+  },  
+  {
+      id: 14,
+      name: "Ododo I Sampson",
+      title: "Secretary General - Media & Communication",
+      image: "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1795949648/download_pwp6kw.jpg"
+  },
+  {
+      id: 14,
+      name: "Sara Mohammed",
+      title: "Director - Broadcast and Media Production (WNN)",
+      image: "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1795950081/download_kcrcax.jpg"
   },
 ];
 
