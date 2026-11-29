@@ -82,7 +82,7 @@ export const globalExecutive = [
   },
   {
       id: 14,
-      name: "Ododo I Sampson",
+      name: "Ododo .I. Sampson",
       title: "Global Director Sales & Marketing",
       image: "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1795949648/download_pwp6kw.jpg"
   },
@@ -310,7 +310,7 @@ export const directors = [
   },  
   {
       id: 14,
-      name: "Ododo I Sampson",
+      name: "Ododo .I. Sampson",
       title: "Secretary General - Media & Communication",
       image: "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1795949648/download_pwp6kw.jpg"
   },
