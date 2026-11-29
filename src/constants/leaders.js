@@ -343,13 +343,13 @@ export const Admins = [
     image:
       "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779380143/WhatsApp_Image_2026-05-21_at_16.55.02_nof2vg.jpg",
   },
-  {
-    id: 27,
-    name: "Jamillah Kachingwe",
-    title: "Operational Manager - UPAM Microfinance",
-    image:
-      "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1793102715/Jamillah_Kachingwe_hlpysn.png",
-  },
+  // {
+  //   id: 27,
+  //   name: "Jamillah Kachingwe",
+  //   title: "Operational Manager - UPAM Microfinance",
+  //   image:
+  //     "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1793102715/Jamillah_Kachingwe_hlpysn.png",
+  // },
   {
     id: 28,
     name: "Niyokwizera Joyce",
