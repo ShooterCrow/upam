@@ -8,7 +8,7 @@ import {
  * apiSlice configuration flags for AutoRecovery.
  * Set to false to disable specific reload/refresh criteria.
  */
-const ENABLE_PERIODIC_RELOAD = true; // Reload after every 6 API requests for stability
+const ENABLE_PERIODIC_RELOAD = false; // Reload after every 25 API requests for stability
 const ENABLE_ERROR_RELOAD = false; // Reload on consecutive GET errors for recovery
 
 const EXCLUDED_ROUTES = ["/register"];
