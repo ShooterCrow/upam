@@ -63,27 +63,27 @@ const About = () => {
 
     const structureLevels = [
         {
-            title: "Global Executives",
-            sectionId: "global-executives",
-            description: "Focused on education, community outreach, innovation, partnerships, and media.",
+            title: "Global Executive",
+            sectionId: "global-executive",
+            description: "Provides strategic direction and oversees UPAM's global mission and portfolios.",
             icon: <Globe className="w-5 h-5" />
         },
         {
-            title: "National Representatives",
-            sectionId: "national-representatives",
-            description: "Active teams across African countries driving local programs and initiatives.",
-            icon: <Activity className="w-5 h-5" />
-        },
-        {
-            title: "Directors",
-            sectionId: "directors",
-            description: "Provides strategic direction and oversees UPAM's global mission.",
+            title: "Internal Management System",
+            sectionId: "internal-management",
+            description: "Runs UPAM's day-to-day operations, programmes, communications and technology.",
             icon: <Shield className="w-5 h-5" />
         },
         {
-            title: "Administrators",
-            sectionId: "administrators",
-            description: "The heartbeat of UPAM â€” everyday Africans working together to build a stronger continent.",
+            title: "Wakanda News Network (WNN)",
+            sectionId: "wakanda-news-network",
+            description: "UPAM's media arm, covering news and stories from across Africa and the diaspora.",
+            icon: <Activity className="w-5 h-5" />
+        },
+        {
+            title: "National Executive",
+            sectionId: "national-executive",
+            description: "Country chapter leaders driving local programs and initiatives.",
             icon: <Users className="w-5 h-5" />
         }
     ];

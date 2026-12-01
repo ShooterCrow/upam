@@ -1,9 +1,9 @@
 import React, { useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { useLocation } from 'react-router-dom';
-import { globalExecutive, nationalRepresentatives, directors, Admins } from '../../constants/leaders';
+import { globalExecutive, internalManagement, wakandaNewsNetwork, nationalExecutive } from '../../constants/leaders';
 import ScrollReveal from '../../components/ScrollReveal';
-import { Users, Globe, Building2, ArrowRight } from 'lucide-react';
+import { Users, Globe, Building2, Newspaper } from 'lucide-react';
 
 const imageRevealVariants = {
     hidden: { opacity: 0, y: 20, scale: 0.95 },
@@ -19,20 +19,38 @@ const imageRevealVariants = {
     })
 };
 
+function getInitials(name) {
+    return name
+        .replace(/^(Dr\.?|Hon\.?|Prof\.?|Mrs?\.?)\s+/i, "")
+        .split(/\s+/)
+        .filter(Boolean)
+        .slice(0, 2)
+        .map((part) => part[0].toUpperCase())
+        .join("");
+}
+
 function ProfileCard({ profile }) {
     return (
         <ScrollReveal direction="up">
             <div className="group flex flex-col gap-4">
                 <div className="relative w-full aspect-[3/4] bg-slate-100 overflow-hidden shadow-sm">
-                    <img
-                        src={profile.image}
-                        alt={profile.name}
-                        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-                        onError={(e) => {
-                            e.target.onerror = null;
-                            e.target.src = "/images/default-avatar.jpg";
-                        }}
-                    />
+                    {profile.image ? (
+                        <img
+                            src={profile.image}
+                            alt={profile.name}
+                            className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                            onError={(e) => {
+                                e.target.onerror = null;
+                                e.target.style.display = "none";
+                            }}
+                        />
+                    ) : (
+                        <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-slate-100 to-slate-200">
+                            <span className="text-3xl sm:text-4xl font-black text-slate-400 tracking-wider" translate="no">
+                                {getInitials(profile.name)}
+                            </span>
+                        </div>
+                    )}
                     {/* <div className="absolute inset-0 bg-gradient-to-t from-slate-900/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" /> */}
                     <div className="absolute bottom-0 left-0 w-1 h-0 bg-[#EB010C] group-hover:h-full transition-all duration-500" />
                 </div>
@@ -43,6 +61,11 @@ function ProfileCard({ profile }) {
                     <p className="text-[#555555] text-xs sm:text-sm font-medium leading-snug mt-0.5 ">
                         {profile.title}
                     </p>
+                    {profile.country && (
+                        <p className="text-[#EB010C] text-[11px] sm:text-xs font-bold uppercase tracking-wider">
+                            {profile.country}
+                        </p>
+                    )}
                 </div>
             </div>
         </ScrollReveal>
@@ -99,9 +122,6 @@ const Leadership = () => {
         return () => cancelAnimationFrame(frame);
     }, [hash]);
 
-    // Get a subset of images for the hero grid
-    const heroImages = [...globalExecutive].slice(0, 4).map(p => p.image);
-
     return (
         <div className="bg-[#FAFAFC] text-slate-900 font-['Inter',_sans-serif] pt-[90px] lg:pt-[110px] overflow-x-hidden">
             {/* Hero Section */}
@@ -129,44 +149,40 @@ const Leadership = () => {
             </div>
 
             <div className="max-w-7xl mx-auto py-12 px-6">
-                {/* Global Executive Section */}
                 <Section
-                    id="global-executives"
-                    title="Global Executives"
-                    subtitle="Visionary Board"
+                    id="global-executive"
+                    title="Global Executive"
+                    subtitle="UPAM National and Global Management System"
                     icon={Globe}
                     profiles={globalExecutive}
-                    description="Our Global Executive team brings together experts from across the continent to spearhead initiatives in education, health, and economic sovereignty."
+                    description="Our Global Executive team brings together leaders from across the continent and the diaspora to steer UPAM's vision and initiatives."
                 />
 
-                {/* National Representatives Section */}
                 <Section
-                    id="national-representatives"
-                    title="National Representatives"
-                    subtitle="Regional Impact"
-                    icon={Users}
-                    profiles={nationalRepresentatives}
-                    description="Bridging the gap between continental vision and local action, our representatives ensure every program is tailored to the needs of individual nations."
-                />
-
-                {/* Directors Section */}
-                <Section
-                    id="directors"
-                    title="Directors"
-                    subtitle="Strategic Oversight"
+                    id="internal-management"
+                    title="Internal Management System"
+                    subtitle="UPAM National and Global Management System"
                     icon={Building2}
-                    profiles={directors}
-                    description="Oversight and financial governance to ensure long-term stability and impact."
+                    profiles={internalManagement}
+                    description="The internal management team runs UPAM's day-to-day operations, programmes, communications and technology."
                 />
 
-                {/* Admins Section */}
                 <Section
-                    id="administrators"
-                    title="Administrators"
-                    subtitle="Dedicated Admins"
+                    id="wakanda-news-network"
+                    title="Wakanda News Network (WNN)"
+                    subtitle="Media"
+                    icon={Newspaper}
+                    profiles={wakandaNewsNetwork}
+                    description="The editorial and reporting team behind the Wakanda News Network."
+                />
+
+                <Section
+                    id="national-executive"
+                    title="National Executive"
+                    subtitle="Country Chapters"
                     icon={Users}
-                    profiles={Admins}
-                    description="Admins dedicated to ensure the continuous progress and growth of the movement."
+                    profiles={nationalExecutive}
+                    description="Bridging the gap between continental vision and local action, our national executives lead UPAM's chapters in each country."
                 />
             </div>
         </div>
