@@ -5,8 +5,8 @@ const CLD = "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto";
 
 export const globalExecutive = [
   { id: 1, name: "Benedicto Mbango", title: "Global President", image: "/pics/Frame 37613.png" },
-  { id: 2, name: "Dr. Priscilia Tsongwain", title: "Vice Global President", image: "/pics/priscilla.jpg" },
-  { id: 3, name: "Nariti Lubosa", title: "Global Secretary General", image: null },
+  { id: 2, name: "Dr. Priscilia Tsongwain", title: "Vice Global President", image: `${CLD}/v1795622231/download_c25tep.jpg` },
+  { id: 3, name: "Nariti Lubosa", title: "Global Secretary General", image: `${CLD}/v1795351744/image_f977f69f_jfx528.jpg` },
   { id: 4, name: "Petrina Nghipudilo", title: "Global Administrator", image: "/pics/petrina.png" },
   {
     id: 5,
@@ -24,7 +24,7 @@ export const globalExecutive = [
     id: 7,
     name: "Nagh Anwi Awa",
     title: "Vice Speaker Francophone & Internal Communications",
-    image: "/pics/Anwi.jpeg",
+    image: `${CLD}/v1795622643/image_50eb01b_lfxfle.jpg`,
   },
   { id: 8, name: "Dr. Huwayda Mohammed", title: "Global Advisor", image: "/pics/huwayda.png" },
   { id: 9, name: "Fostino Kaswada", title: "National Advisor Malawi", image: null },
@@ -38,7 +38,7 @@ export const globalExecutive = [
     id: 11,
     name: "Hon. Lorraine Matekenya",
     title: "Global Secretary of Legal Affairs",
-    image: "/pics/lorraine.png",
+    image: `${CLD}/v1794809846/download_hvzeix.jpg`,
   },
   {
     id: 12,
@@ -46,7 +46,7 @@ export const globalExecutive = [
     title: "Assistant Global Secretary of Legal Affairs",
     image: "/pics/standa.jpeg",
   },
-  { id: 13, name: "Sharon Mbuna", title: "Legal Affairs Malawi", image: null },
+  { id: 13, name: "Sharon Mbuna", title: "Legal Affairs Malawi", image: `${CLD}/v1795351743/image_c36d7a9c_pal4vt.jpg` },
   {
     id: 14,
     name: "Abdulhamid Idris",
@@ -123,7 +123,7 @@ export const internalManagement = [
     id: 105,
     name: "Sampson Ododoo",
     title: "Manager of Social Media & Project Manager UPAM Health Systems",
-    image: null,
+    image: `${CLD}/v1795949648/download_pwp6kw.jpg`,
   },
   { id: 106, name: "Ekemonye Praise", title: "Media and Communication", image: null },
   { id: 107, name: "Peace Nwokporo", title: "Director of Social Media", image: null },
@@ -139,12 +139,12 @@ export const internalManagement = [
     title: "Director of Event and Planning",
     image: `${CLD}/v1793963661/williams_ci3zr9.png`,
   },
-  { id: 110, name: "Samuel Isiah", title: "Graphic Designer", image: null },
+  { id: 110, name: "Samuel Isiah", title: "Graphic Designer", image: `${CLD}/v1794809619/download_avosvp.jpg` },
 ];
 
 export const wakandaNewsNetwork = [
   { id: 201, name: "Dr. Shahid Siddiqui", title: "Sr. Global Executive Officer", image: null },
-  { id: 202, name: "Sara Mohammed", title: "Global Director", image: null },
+  { id: 202, name: "Sara Mohammed", title: "Global Director", image: `${CLD}/v1795950081/download_kcrcax.jpg` },
   { id: 203, name: "Kevin Atamba Ochieng", title: "Director of Newspaper", image: null },
   {
     id: 204,
@@ -217,7 +217,7 @@ export const nationalExecutive = [
     title: "Secretary General",
     image: `${CLD}/v1794395589/download_rtk7gc.jpg`,
   },
-  { id: 311, name: "Blessings Nanguwo", country: "Malawi", title: "Representative", image: null },
+  { id: 311, name: "Blessings Nanguwo", country: "Malawi", title: "Representative", image: `${CLD}/v1795622643/image_cce33581_ktoals.jpg` },
   { id: 312, name: "Daniel Chikopa", country: "Malawi", title: "Vice Representative", image: null },
   {
     id: 313,
@@ -233,8 +233,8 @@ export const nationalExecutive = [
     title: "Secretary General",
     image: `${CLD}/v1793963661/williams_ci3zr9.png`,
   },
-  { id: 315, name: "Idris Yusuf Abduljaleel", country: "Nigeria", title: "Vice Secretary", image: null },
-  { id: 316, name: "Frank Minga", country: "Tanzania", title: "Representative", image: "/pics/minga.png" },
+  { id: 315, name: "Idris Yusuf Abduljaleel", country: "Nigeria", title: "Vice Secretary", image: `${CLD}/v1795622643/image_35e69a18_h6ta1f.jpg` },
+  { id: 316, name: "Frank Minga", country: "Tanzania", title: "Representative", image: `${CLD}/v1795622643/image_5a73514f_zmp2wb.jpg` },
   {
     id: 317,
     name: "Ally Watson Mwasungile",
@@ -257,6 +257,6 @@ export const nationalExecutive = [
     title: "Secretary General",
     image: `${CLD}/v1794395759/download_vc9seg.jpg`,
   },
-  { id: 321, name: "Felistas Tendayi Chikaura", country: "Zimbabwe", title: "Representative", image: null },
-  { id: 322, name: "Elizabeth Samakande", country: "Zimbabwe", title: "Secretary General", image: null },
+  { id: 321, name: "Felistas Tendayi Chikaura", country: "Zimbabwe", title: "Representative", image: `${CLD}/v1795351744/image_f5b42884_xwy3gq.jpg` },
+  { id: 322, name: "Elizabeth Samakande", country: "Zimbabwe", title: "Secretary General", image: `${CLD}/v1795351744/image_830430d7_ku8pjy.jpg` },
 ];

@@ -16,7 +16,26 @@ import {
 } from 'lucide-react';
 import ScrollReveal from '../../components/ScrollReveal';
 import WorldMapWithMarkers from '../../component/ui/WorldMapWithMarkers';
+import DualScrollingGallery from '../../component/ui/DualScrollingGallery';
 import { Link } from 'react-router-dom';
+
+const galleryRow1 = [
+    "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779288418/384bf4174dffb9995e47ecfadad2844a1c7d067a_brppyj.jpg",
+    "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779214104/39167ef588ea05d0dbf7a9b1527a68952ea3b2cf_ksjhwg.png",
+    "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779288157/dbccf0c78cdb3ba4ed57fe9088f1f7582b761665_sucuow.jpg",
+    "https://res.cloudinary.com/dyy6gisnk/image/upload/v1782491358/bd04a7a4ac0a5ecdb4216d379daccc9797a90c12_ztqcqh_hbw7fd.jpg",
+    "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779443390/4295b57ab6d99005f92560cffef9c5e1d2acc0f4_unr3mf.jpg",
+    "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779443386/9ab71b884c373f83d32fabdda6f6590c98490278_jprsen.jpg",
+];
+
+const galleryRow2 = [
+    "https://res.cloudinary.com/dyy6gisnk/image/upload/v1782491358/bd04a7a4ac0a5ecdb4216d379daccc9797a90c12_ztqcqh_hbw7fd.jpg",
+    "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779443386/9ab71b884c373f83d32fabdda6f6590c98490278_jprsen.jpg",
+    "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779288157/dbccf0c78cdb3ba4ed57fe9088f1f7582b761665_sucuow.jpg",
+    "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779443390/4295b57ab6d99005f92560cffef9c5e1d2acc0f4_unr3mf.jpg",
+    "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779214104/39167ef588ea05d0dbf7a9b1527a68952ea3b2cf_ksjhwg.png",
+    "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779288418/384bf4174dffb9995e47ecfadad2844a1c7d067a_brppyj.jpg",
+];
 
 const About = () => {
     const projects = [
@@ -44,23 +63,27 @@ const About = () => {
 
     const structureLevels = [
         {
-            title: "Board of trustees",
-            description: "Provides strategic direction and oversees UPAM's global mission.",
-            icon: <Shield className="w-5 h-5" />
-        },
-        {
-            title: "Global Executives",
-            description: "Focused on education, community outreach, innovation, partnerships, and media.",
+            title: "Global Executive",
+            sectionId: "global-executive",
+            description: "Provides strategic direction and oversees UPAM's global mission and portfolios.",
             icon: <Globe className="w-5 h-5" />
         },
         {
-            title: "National Executives",
-            description: "Active teams across African countries driving local programs and initiatives.",
+            title: "Internal Management System",
+            sectionId: "internal-management",
+            description: "Runs UPAM's day-to-day operations, programmes, communications and technology.",
+            icon: <Shield className="w-5 h-5" />
+        },
+        {
+            title: "Wakanda News Network (WNN)",
+            sectionId: "wakanda-news-network",
+            description: "UPAM's media arm, covering news and stories from across Africa and the diaspora.",
             icon: <Activity className="w-5 h-5" />
         },
         {
-            title: "Members",
-            description: "The heartbeat of UPAM â€” everyday Africans working together to build a stronger continent.",
+            title: "National Executive",
+            sectionId: "national-executive",
+            description: "Country chapter leaders driving local programs and initiatives.",
             icon: <Users className="w-5 h-5" />
         }
     ];
@@ -349,67 +372,7 @@ const About = () => {
                 </ScrollReveal>
 
                 <div className="w-full -mx-4 md:-mx-8">
-                    {/* Row 1 â€” scrolls left */}
-                    <div className="relative overflow-hidden py-1">
-                        <div className="absolute hidden lg:block left-0 top-0 bottom-0 w-24 bg-gradient-to-r from-white to-transparent z-10 pointer-events-none" />
-                        <div className="absolute hidden lg:block right-0 top-0 bottom-0 w-24 bg-gradient-to-l from-white to-transparent z-10 pointer-events-none" />
-                        <div className="flex animate-scroll-slow">
-                            {[
-                                "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779288418/384bf4174dffb9995e47ecfadad2844a1c7d067a_brppyj.jpg",
-                                "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779214104/39167ef588ea05d0dbf7a9b1527a68952ea3b2cf_ksjhwg.png",
-                                "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779288157/dbccf0c78cdb3ba4ed57fe9088f1f7582b761665_sucuow.jpg",
-                                "https://res.cloudinary.com/dyy6gisnk/image/upload/v1782491358/bd04a7a4ac0a5ecdb4216d379daccc9797a90c12_ztqcqh_hbw7fd.jpg",
-                                "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779443390/4295b57ab6d99005f92560cffef9c5e1d2acc0f4_unr3mf.jpg",
-                                "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779443386/9ab71b884c373f83d32fabdda6f6590c98490278_jprsen.jpg",
-                                "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779288418/384bf4174dffb9995e47ecfadad2844a1c7d067a_brppyj.jpg",
-                                "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779214104/39167ef588ea05d0dbf7a9b1527a68952ea3b2cf_ksjhwg.png",
-                                "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779288157/dbccf0c78cdb3ba4ed57fe9088f1f7582b761665_sucuow.jpg",
-                                "https://res.cloudinary.com/dyy6gisnk/image/upload/v1782491358/bd04a7a4ac0a5ecdb4216d379daccc9797a90c12_ztqcqh_hbw7fd.jpg",
-                                "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779443390/4295b57ab6d99005f92560cffef9c5e1d2acc0f4_unr3mf.jpg",
-                                "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779443386/9ab71b884c373f83d32fabdda6f6590c98490278_jprsen.jpg",
-                            ].map((src, idx) => (
-                                <div key={idx} className="flex-shrink-0 w-60 md:w-72 lg:w-80 mx-2 group">
-                                    <div className="relative overflow-hidden bg-black shadow-md">
-                                        <div className="aspect-[4/3] overflow-hidden">
-                                            <img src={src} alt={`gallery-${idx}`} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
-                                        </div>
-                                        <div className="absolute inset-x-0 bottom-0 h-1 bg-[#EB010C] scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left" />
-                                    </div>
-                                </div>
-                            ))}
-                        </div>
-                    </div>
-
-                    {/* Row 2 â€” scrolls right */}
-                    <div className="relative overflow-hidden py-1 mt-3">
-                        <div className="absolute hidden lg:block left-0 top-0 bottom-0 w-24 bg-gradient-to-r from-white to-transparent z-10 pointer-events-none" />
-                        <div className="absolute hidden lg:block right-0 top-0 bottom-0 w-24 bg-gradient-to-l from-white to-transparent z-10 pointer-events-none" />
-                        <div className="flex animate-scroll-slow-reverse">
-                            {[
-                                "https://res.cloudinary.com/dyy6gisnk/image/upload/v1782491358/bd04a7a4ac0a5ecdb4216d379daccc9797a90c12_ztqcqh_hbw7fd.jpg",
-                                "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779443386/9ab71b884c373f83d32fabdda6f6590c98490278_jprsen.jpg",
-                                "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779288157/dbccf0c78cdb3ba4ed57fe9088f1f7582b761665_sucuow.jpg",
-                                "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779443390/4295b57ab6d99005f92560cffef9c5e1d2acc0f4_unr3mf.jpg",
-                                "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779214104/39167ef588ea05d0dbf7a9b1527a68952ea3b2cf_ksjhwg.png",
-                                "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779288418/384bf4174dffb9995e47ecfadad2844a1c7d067a_brppyj.jpg",
-                                "https://res.cloudinary.com/dyy6gisnk/image/upload/v1782491358/bd04a7a4ac0a5ecdb4216d379daccc9797a90c12_ztqcqh_hbw7fd.jpg",
-                                "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779443386/9ab71b884c373f83d32fabdda6f6590c98490278_jprsen.jpg",
-                                "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779288157/dbccf0c78cdb3ba4ed57fe9088f1f7582b761665_sucuow.jpg",
-                                "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779443390/4295b57ab6d99005f92560cffef9c5e1d2acc0f4_unr3mf.jpg",
-                                "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779214104/39167ef588ea05d0dbf7a9b1527a68952ea3b2cf_ksjhwg.png",
-                                "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779288418/384bf4174dffb9995e47ecfadad2844a1c7d067a_brppyj.jpg",
-                            ].map((src, idx) => (
-                                <div key={idx} className="flex-shrink-0 w-60 md:w-72 lg:w-80 mx-2 group">
-                                    <div className="relative overflow-hidden bg-black shadow-md">
-                                        <div className="aspect-[4/3] overflow-hidden">
-                                            <img src={src} alt={`gallery-${idx}`} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
-                                        </div>
-                                        <div className="absolute inset-x-0 bottom-0 h-1 bg-[#EB010C] scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left" />
-                                    </div>
-                                </div>
-                            ))}
-                        </div>
-                    </div>
+                    <DualScrollingGallery row1={galleryRow1} row2={galleryRow2} />
                 </div>
             </section>
 
@@ -443,8 +406,12 @@ const About = () => {
                     </ScrollReveal>
 
                     <ScrollReveal direction="right" className="space-y-4">
-                        {structureLevels.map((level, idx) => (
-                            <div key={idx} className="group p-6 bg-white/5 border border-white/10 hover:bg-white/10 transition-all duration-300 border-l-4 hover:border-l-[#EB010C] border-l-transparent">
+                        {structureLevels.map((level) => (
+                            <Link
+                                key={level.sectionId}
+                                to={`/leadership#${level.sectionId}`}
+                                className="group block p-6 bg-white/5 border border-white/10 hover:bg-white/10 transition-all duration-300 border-l-4 hover:border-l-[#EB010C] border-l-transparent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                            >
                                 <div className="flex gap-5 items-center">
                                     <div className="shrink-0 p-3 bg-white/10 text-[#EB010C]">
                                         {level.icon}
@@ -455,7 +422,7 @@ const About = () => {
                                     </div>
                                     <ChevronRight className="ml-auto text-slate-600 group-hover:text-white transition-colors" size={20} />
                                 </div>
-                            </div>
+                            </Link>
                         ))}
                     </ScrollReveal>
                 </div>

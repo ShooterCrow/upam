@@ -1,6 +1,6 @@
-﻿import React from 'react';
+import React, { useEffect } from 'react';
 import { motion } from 'framer-motion';
-import { Link } from 'react-router-dom';
+import { useLocation } from 'react-router-dom';
 import { globalExecutive, internalManagement, wakandaNewsNetwork, nationalExecutive } from '../../constants/leaders';
 import ScrollReveal from '../../components/ScrollReveal';
 import { Users, Globe, Building2, Newspaper } from 'lucide-react';
@@ -72,11 +72,11 @@ function ProfileCard({ profile }) {
     );
 }
 
-function Section({ title, subtitle, profiles, description, icon: Icon }) {
+function Section({ id, title, subtitle, profiles, description, icon: Icon }) {
     return (
         <>
             {profiles.length > 0 && (
-                <section className="mb-24 md:mb-32">
+                <section id={id} className="mb-24 md:mb-32 scroll-mt-28">
                     <ScrollReveal direction="left">
                         <div className="mb-12 md:mb-16 max-w-3xl">
                             <div className="flex items-center gap-3 mb-4">
@@ -107,6 +107,21 @@ function Section({ title, subtitle, profiles, description, icon: Icon }) {
 }
 
 const Leadership = () => {
+    const { hash } = useLocation();
+
+    useEffect(() => {
+        if (!hash) return undefined;
+
+        const frame = requestAnimationFrame(() => {
+            document.getElementById(hash.slice(1))?.scrollIntoView({
+                behavior: 'smooth',
+                block: 'start'
+            });
+        });
+
+        return () => cancelAnimationFrame(frame);
+    }, [hash]);
+
     return (
         <div className="bg-[#FAFAFC] text-slate-900 font-['Inter',_sans-serif] pt-[90px] lg:pt-[110px] overflow-x-hidden">
             {/* Hero Section */}
@@ -135,6 +150,7 @@ const Leadership = () => {
 
             <div className="max-w-7xl mx-auto py-12 px-6">
                 <Section
+                    id="global-executive"
                     title="Global Executive"
                     subtitle="UPAM National and Global Management System"
                     icon={Globe}
@@ -143,6 +159,7 @@ const Leadership = () => {
                 />
 
                 <Section
+                    id="internal-management"
                     title="Internal Management System"
                     subtitle="UPAM National and Global Management System"
                     icon={Building2}
@@ -151,6 +168,7 @@ const Leadership = () => {
                 />
 
                 <Section
+                    id="wakanda-news-network"
                     title="Wakanda News Network (WNN)"
                     subtitle="Media"
                     icon={Newspaper}
@@ -159,6 +177,7 @@ const Leadership = () => {
                 />
 
                 <Section
+                    id="national-executive"
                     title="National Executive"
                     subtitle="Country Chapters"
                     icon={Users}

@@ -1,6 +1,8 @@
 import React, { useEffect } from 'react';
 import { useRouteError } from 'react-router-dom';
 
+const ENABLE_CHUNK_RELOAD = false;
+
 export function GlobalErrorBoundary() {
     const error = useRouteError();
 
@@ -10,7 +12,7 @@ export function GlobalErrorBoundary() {
             error?.message?.includes("Failed to fetch dynamically imported module") ||
             error?.message?.includes("Importing a module script failed");
 
-        if (isChunkLoadError) {
+        if (isChunkLoadError && ENABLE_CHUNK_RELOAD) {
             // Force a hard refresh bypassing cache to fetch the new index.html and chunks
             window.location.reload(true);
         }
