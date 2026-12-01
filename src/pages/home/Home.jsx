@@ -9,6 +9,8 @@ import FAQ from '../../component/ui/FAQ';
 import { Link } from 'react-router-dom';
 import WorldMapWithMarkers from '../../component/ui/WorldMapWithMarkers';
 import { globalExecutive } from '../../constants/leaders';
+
+const featuredLeaders = globalExecutive.filter((leader) => leader.image);
 import ScrollReveal from '../../components/ScrollReveal';
 import { useGetEventsQuery } from '../UserAdminPages/admin/calendarApiSlice';
 import { events as staticEvents } from '../events/eventsData';
@@ -659,7 +661,7 @@ const Index = () => {
                                     {/* Scrolling track — auto-scrolls; mouse wheel / drag to scroll */}
                                     <div className="flex w-max">
                                         {/* First full set of leaders */}
-                                        {globalExecutive.map((leader, index) => (
+                                        {featuredLeaders.map((leader, index) => (
                                             <div
                                                 key={`leader-first-${leader.id}-${index}`}
                                                 className="flex-shrink-0 w-[180px] sm:w-[200px] md:w-[220px] mx-3 group flex flex-col gap-3"
@@ -689,7 +691,7 @@ const Index = () => {
                                         ))}
 
                                         {/* Second full duplicate set for seamless scrolling */}
-                                        {globalExecutive.map((leader, index) => (
+                                        {featuredLeaders.map((leader, index) => (
                                             <div
                                                 key={`leader-duplicate-${leader.id}-${index}`}
                                                 className="flex-shrink-0 w-[180px] sm:w-[200px] md:w-[220px] mx-3 group flex flex-col gap-3"

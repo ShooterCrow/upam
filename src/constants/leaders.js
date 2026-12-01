@@ -1,293 +1,262 @@
+// Structure and order follow the "UPAM National and Global Management System" document.
+// Members without a photo have `image: null` and render with an initials placeholder.
+
+const CLD = "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto";
+
 export const globalExecutive = [
-  {
-    id: 1,
-    name: "Benedicto Mbango",
-    title: "Global President (UPAM)",
-    image: "/pics/Frame 37613.png",
-  },
-  // {
-  //     id: 2,
-  //     name: "Priscilla Tsongavain",
-  //     title: "Vice President (UPAM)",
-  //     image: "/pics/priscilla.jpg"
-  // },
-  {
-    id: 3,
-    name: "Petrina Nghipondilo Shilindi",
-    title: "Global Executive Administrator II",
-    image: "/pics/petrina.png",
-  },
-  {
-    id: 4,
-    name: "Akpor Emmanuel Terfa",
-    title: "Global Secretary General",
-    image: "/pics/terfa.png",
-  },
+  { id: 1, name: "Benedicto Mbango", title: "Global President", image: "/pics/Frame 37613.png" },
+  { id: 2, name: "Dr. Priscilia Tsongwain", title: "Vice Global President", image: "/pics/priscilla.jpg" },
+  { id: 3, name: "Nariti Lubosa", title: "Global Secretary General", image: null },
+  { id: 4, name: "Petrina Nghipudilo", title: "Global Administrator", image: "/pics/petrina.png" },
   {
     id: 5,
-    name: "Augustine Nyakatoma",
-    title: "Speaker of National Representative",
-    image:
-      "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1794395744/download_mpifa3.jpg",
+    name: "Sampson Wesseh",
+    title: "Membership Admin",
+    image: `${CLD}/v1779380143/WhatsApp_Image_2026-05-21_at_16.55.02_nof2vg.jpg`,
   },
   {
-      id: 6,
-      name: "Traimo Lazaro Gavu",
-      title: "Global Executive of Enterprises",
-      image: "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1793095782/Traimo_Lazaro_Gavu1_kgwfud.jpg"
+    id: 6,
+    name: "Augustine Nyakatoma",
+    title: "Speaker of the House",
+    image: `${CLD}/v1794395744/download_mpifa3.jpg`,
   },
   {
     id: 7,
-    name: "Dr Venetta Mwengella",
-    title: "Global Secretary of Health",
+    name: "Nagh Anwi Awa",
+    title: "Vice Speaker Francophone & Internal Communications",
+    image: "/pics/Anwi.jpeg",
+  },
+  { id: 8, name: "Dr. Huwayda Mohammed", title: "Global Advisor", image: "/pics/huwayda.png" },
+  { id: 9, name: "Fostino Kaswada", title: "National Advisor Malawi", image: null },
+  {
+    id: 10,
+    name: "Dr. Venetta Mwengella",
+    title: "Global Secretary of Health & Global Treasurer",
     image: "/pics/venetta.png",
   },
-  // {
-  //     id: 8,
-  //     name: "Hon. Lorraine Malekanya",
-  //     title: "Global Secretary of Legal Affairs",
-  //     image: "/pics/lorraine.png"
-  // },
-  {
-    id: 9,
-    name: "Mrs. Muthoni Mwangi",
-    title: "Global Secretary of Partnership and Networking",
-    image:
-      "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779380148/WhatsApp_Image_2026-05-21_at_17.02.29_wxvgj5.jpg",
-  },
-  // {
-  //     id: 10,
-  //     name: "Miheret Gemida",
-  //     title: "Global Secretary of Business and Enterprises",
-  //     image: "/pics/mihiret.png"
-  // },
   {
     id: 11,
-    name: "Dr Huwayda Mohamed Ali",
-    title: "Global Adviser",
-    image: "/pics/huwayda.png",
+    name: "Hon. Lorraine Matekenya",
+    title: "Global Secretary of Legal Affairs",
+    image: "/pics/lorraine.png",
   },
   {
     id: 12,
-    name: "Pius Ntinya",
-    title: "Global Secretary for Education",
-    image:
-      "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779381405/pius-removebg-preview_1_zigjla.png",
-  },
-  {
-      id: 13,
-      name: "Abdulhamid Idris Yusuf",
-      title: "Global Secretary of ICT",
-      image: "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1793963662/hamid_g50myr.png"
-  },
-  // {
-  //     id: 14,
-  //     name: "Prisca Iweobi",
-  //     title: "Global Secretary of Media and Communications",
-  //     image: "/pics/prisca.png"
-  // },
-  // {
-  //     id: 15,
-  //     name: "Dr Titus Orngu",
-  //     title: "Global Secretary of Women Children and Youth",
-  //     image: "/pics/titus.png"
-  // },
-  //   {
-  //     id: 16,
-  //     name: "Magu Anwi Awa",
-  //     title: "Global Secretary of Agriculture",
-  //     image: "/pics/Anwi.jpeg",
-  //   },
-];
-
-export const nationalRepresentatives = [
-  {
-    id: 17,
-    name: "Rachel Eleojo Sunday",
-    title: "National Representative Nigeria",
-    image:
-      "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1780001980/WhatsApp_Image_2026-05-27_at_04.11.51-removebg-preview_2_gmemka.png",
-  },
-  //   {
-  //     id: 18,
-  //     name: "Frank Minga",
-  //     title: "National Representative Tanzania",
-  //     image: "/pics/minga.png",
-  //   },
-  {
-    id: 19,
-    name: "Clement McDonald",
-    title: "National Representative Jamaica",
-    image:
-      "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779469978/baaa595454893fe572eb9897f235aaf4aeaf854c_yjdaoa.jpg",
-  },
-  {
-    id: 20,
-    name: "Sarah Mcipo",
-    title: "National Representative Mozambique",
-    image:
-      "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1794395545/download_mnpqfx.jpg",
-  },
-  {
-    id: 21,
-    name: "Luumuno Mukoka",
-    title: "National Representative Zambia",
-    image:
-      "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1794395797/download_tucbyi.jpg",
-  },
-  {
-    id: 22,
-    name: "Mohammed Barkissou",
-    title: "National Representative Benin",
-    image:
-      "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1794395820/download_aop4l2.jpg",
-  },
-  {
-    id: 23,
-    name: "Niyubahwe Josue",
-    title: "National Representative Burundi",
-    image:
-      "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1794395856/download_vpgzh3.jpg",
-  },
-  {
-    id: 24,
-    name: "Cherif Nkeshimana",
-    title: "Vice National Representative Burundi",
-    image:
-      "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1794395940/download_q6x0vm.jpg",
-  },
-];
-
-export const directors = [
-  {
-    id: 19,
-    name: "Benedicto Mbango",
-    title: "Director of UPAM Holdings",
-    image: "/pics/Frame 37613.png",
-  },
-  // {
-  //     id: 20,
-  //     name: "Hon. Lorraine Malekanya",
-  //     title: "Secretary of UPAM Holdings",
-  //     image: "/pics/lorraine.png"
-  // },
-  // {
-  //     id: 21,
-  //     name: "Prof. Njoroge Gitomeh",
-  //     title: "Finance Officer",
-  //     image: "/pics/prof-njoroge.jpeg"
-  // },
-  {
-    id: 22,
-    name: "Dr Venesta Mwengella",
-    title: "Treasurer",
-    image: "/pics/venetta.png",
-  },
-  {
-    id: 23,
-    name: "Rachel Eleojo Sunday",
-    title: "Director of UPAM Academy",
-    image:
-      "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1780001980/WhatsApp_Image_2026-05-27_at_04.11.51-removebg-preview_2_gmemka.png",
-  },
-  {
-    id: 24,
-    name: "Rita Agu",
-    title: "Director of internal communications",
-    image:
-      "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779380144/WhatsApp_Image_2026-05-21_at_16.58.27_yb5mhj.jpg",
-  },
-  
-  {
-      id: 17,
-      name: "Kettie Mchekeni",
-      title: "Operational and Finance Assistant Manager",
-      image: "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1793095370/Kettie_djfawa.png"
-  },
-  {
-    id: 25,
-    name: "Victor Onyekwere",
-    title: "Director of Intern Programme & Training",
-    image:
-      "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779376626/d9331509-c158-479b-8428-b6a3d0c1163e_wj9hqv.png",
-  },
-  {
-    id: 25,
-    name: "Alade Jamiu",
-    title: "Project Manager",
-    image:
-      "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1793963664/alade_eldzcf.png",
-  },
-  {
-    id: 27,
-    name: "Williams John Ominyi",
-    title: "Secretary General - Nigeria Chapter",
-    image:
-      "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1793963661/williams_ci3zr9.png",
-  },
-  {
-    id: 27,
-    name: "Ally Watson Mwasungile",
-    title: "Secretary General - Tanzania Chapter",
-    image:
-      "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1793963661/tanzania_tv7pud.png",
-  },
-  {
-    id: 28,
-    name: "Celso Patricio Fulaitone Dimba",
-    title: "Secretary General - Mozambique Chapter",
-    image:
-      "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1794395589/download_rtk7gc.jpg",
-  },
-  {
-    id: 29,
-    name: "Christine Mulochwa",
-    title: "Secretary General - Zambia Chapter",
-    image:
-      "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1794395759/download_vc9seg.jpg",
-  },
-  {
-    id: 30,
-    name: "Niyomwungere Elvis",
-    title: "Secretary General - Burundi Chapter",
-    image:
-      "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1794395881/download_ly2ok0.jpg",
-  },
-];
-
-export const Admins = [
-  {
-    id: 17,
     name: "Standa Sani",
-    title: "Legal Affairs",
+    title: "Assistant Global Secretary of Legal Affairs",
     image: "/pics/standa.jpeg",
   },
+  { id: 13, name: "Sharon Mbuna", title: "Legal Affairs Malawi", image: null },
   {
-    id: 25,
-    name: "Faith Augustine",
-    title: "Reporter",
-    image:
-      "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1793834682/IMG_1075.JPG_jdwv4m.png",
+    id: 14,
+    name: "Abdulhamid Idris",
+    title: "Global Secretary of ICT",
+    image: `${CLD}/v1793963662/hamid_g50myr.png`,
   },
   {
-    id: 26,
-    name: "Sampson D. Wesseh",
-    title: "Membership Admin",
-    image:
-      "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1779380143/WhatsApp_Image_2026-05-21_at_16.55.02_nof2vg.jpg",
+    id: 15,
+    name: "Traimo Lazaro Gavu",
+    title: "Global Secretary of Business and Enterprises",
+    image: `${CLD}/v1793095782/Traimo_Lazaro_Gavu1_kgwfud.jpg`,
   },
+  {
+    id: 16,
+    name: "Clement McDonald",
+    title: "Business and Enterprises",
+    image: `${CLD}/v1779469978/baaa595454893fe572eb9897f235aaf4aeaf854c_yjdaoa.jpg`,
+  },
+  { id: 17, name: "Godwin Blessings Joseph", title: "Global Secretary of Human Resources", image: null },
+  { id: 18, name: "Itodo Daniel", title: "Global Secretary of Integration", image: "/pics/itodo.png" },
+  { id: 19, name: "Sande Kennedy", title: "Tech Support and Digital Asset Controller", image: null },
+  { id: 20, name: "Marshal Unduemi", title: "ICT Digital Asset Admin & System Engineer", image: null },
+  { id: 21, name: "Larissa Anong", title: "Global Secretary of Agriculture", image: null },
+  {
+    id: 22,
+    name: "Dr. Titus Orngu",
+    title: "Global Secretary of Women, Children & Youth",
+    image: "/pics/titus.png",
+  },
+  {
+    id: 23,
+    name: "Mothuni Mwangi",
+    title: "Global Secretary of Partnership and Networking",
+    image: `${CLD}/v1779380148/WhatsApp_Image_2026-05-21_at_17.02.29_wxvgj5.jpg`,
+  },
+  { id: 24, name: "Njoroge Gitome", title: "Global Secretary of Finance", image: "/pics/prof-njoroge.jpeg" },
+  { id: 25, name: "Maureen Commandoes", title: "Department of Finance", image: null },
+  { id: 26, name: "Mihiret Germida", title: "Business & Enterprises", image: "/pics/mihiret.png" },
   {
     id: 27,
-    name: "Jamillah Kachingwe",
-    title: "Operational Manager - UPAM Microfinance",
-    image:
-      "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1793102715/Jamillah_Kachingwe_hlpysn.png",
+    name: "Prisca Ongonna",
+    title: "Global Secretary of Media and Communications",
+    image: "/pics/prisca.png",
+  },
+  { id: 28, name: "Peter Wealth", title: "Global Advisor", image: null },
+];
+
+export const internalManagement = [
+  {
+    id: 101,
+    name: "Alade Jamiu",
+    title: "ICT Project Manager & Dev.",
+    image: `${CLD}/v1793963664/alade_eldzcf.png`,
   },
   {
-    id: 28,
-    name: "Niyokwizera Joyce",
-    title: "Treasurer - Burundi Chapter",
-    image:
-      "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto/v1794395979/download_hjfe2m.jpg",
+    id: 102,
+    name: "Victor Onyekwere",
+    title: "Director of Internship, Training & Dev.",
+    image: `${CLD}/v1779376626/d9331509-c158-479b-8428-b6a3d0c1163e_wj9hqv.png`,
   },
+  {
+    id: 103,
+    name: "Racheal Sunday Eleojo",
+    title: "Director of UPAM Academy",
+    image: `${CLD}/v1780001980/WhatsApp_Image_2026-05-27_at_04.11.51-removebg-preview_2_gmemka.png`,
+  },
+  {
+    id: 104,
+    name: "Rita Agu",
+    title: "Director of Internal Communication",
+    image: `${CLD}/v1779380144/WhatsApp_Image_2026-05-21_at_16.58.27_yb5mhj.jpg`,
+  },
+  {
+    id: 105,
+    name: "Sampson Ododoo",
+    title: "Manager of Social Media & Project Manager UPAM Health Systems",
+    image: null,
+  },
+  { id: 106, name: "Ekemonye Praise", title: "Media and Communication", image: null },
+  { id: 107, name: "Peace Nwokporo", title: "Director of Social Media", image: null },
+  {
+    id: 108,
+    name: "Kettie Mchekeni",
+    title: "Operations Manager UPAM Finance",
+    image: `${CLD}/v1793095370/Kettie_djfawa.png`,
+  },
+  {
+    id: 109,
+    name: "Williams John Ominyi",
+    title: "Director of Event and Planning",
+    image: `${CLD}/v1793963661/williams_ci3zr9.png`,
+  },
+  { id: 110, name: "Samuel Isiah", title: "Graphic Designer", image: null },
+];
+
+export const wakandaNewsNetwork = [
+  { id: 201, name: "Dr. Shahid Siddiqui", title: "Sr. Global Executive Officer", image: null },
+  { id: 202, name: "Sara Mohammed", title: "Global Director", image: null },
+  { id: 203, name: "Kevin Atamba Ochieng", title: "Director of Newspaper", image: null },
+  {
+    id: 204,
+    name: "Faith Augustine",
+    title: "Reporter",
+    image: `${CLD}/v1793834682/IMG_1075.JPG_jdwv4m.png`,
+  },
+  { id: 205, name: "Peace Nwokporo", title: "Reporter", image: null },
+  { id: 206, name: "Hamad Rashid", title: "Reporter", image: null },
+  { id: 207, name: "Mohammed Nasir", title: "Management & Editorial", image: null },
+  { id: 208, name: "Wisdom Ugwuegbu", title: "Management & Editorial", image: null },
+];
+
+export const nationalExecutive = [
+  {
+    id: 301,
+    name: "Mohammed Barkissou",
+    country: "Benin",
+    title: "Representative",
+    image: `${CLD}/v1794395820/download_aop4l2.jpg`,
+  },
+  {
+    id: 302,
+    name: "Niyubahwe Josue",
+    country: "Burundi",
+    title: "Representative",
+    image: `${CLD}/v1794395856/download_vpgzh3.jpg`,
+  },
+  {
+    id: 303,
+    name: "Cherif Nkeshimana",
+    country: "Burundi",
+    title: "Vice Representative",
+    image: `${CLD}/v1794395940/download_q6x0vm.jpg`,
+  },
+  {
+    id: 304,
+    name: "Nyyomwungere Elvis",
+    country: "Burundi",
+    title: "Secretary General",
+    image: `${CLD}/v1794395881/download_ly2ok0.jpg`,
+  },
+  {
+    id: 305,
+    name: "Niyokwizera Joyce",
+    country: "Burundi",
+    title: "National Treasurer",
+    image: `${CLD}/v1794395979/download_hjfe2m.jpg`,
+  },
+  { id: 306, name: "Fointama Fointama", country: "Cameroon", title: "Representative", image: null },
+  { id: 307, name: "Meron Mamo", country: "Ethiopia", title: "Representative", image: null },
+  {
+    id: 308,
+    name: "Clement McDonald",
+    country: "Jamaica",
+    title: "Representative",
+    image: `${CLD}/v1779469978/baaa595454893fe572eb9897f235aaf4aeaf854c_yjdaoa.jpg`,
+  },
+  {
+    id: 309,
+    name: "Sarah Mcipo",
+    country: "Mozambique",
+    title: "Representative",
+    image: `${CLD}/v1794395545/download_mnpqfx.jpg`,
+  },
+  {
+    id: 310,
+    name: "Celso Patricio Fulaitone",
+    country: "Mozambique",
+    title: "Secretary General",
+    image: `${CLD}/v1794395589/download_rtk7gc.jpg`,
+  },
+  { id: 311, name: "Blessings Nanguwo", country: "Malawi", title: "Representative", image: null },
+  { id: 312, name: "Daniel Chikopa", country: "Malawi", title: "Vice Representative", image: null },
+  {
+    id: 313,
+    name: "Racheal Leojo Sunday",
+    country: "Nigeria",
+    title: "Representative",
+    image: `${CLD}/v1780001980/WhatsApp_Image_2026-05-27_at_04.11.51-removebg-preview_2_gmemka.png`,
+  },
+  {
+    id: 314,
+    name: "Williams John Ominyi",
+    country: "Nigeria",
+    title: "Secretary General",
+    image: `${CLD}/v1793963661/williams_ci3zr9.png`,
+  },
+  { id: 315, name: "Idris Yusuf Abduljaleel", country: "Nigeria", title: "Vice Secretary", image: null },
+  { id: 316, name: "Frank Minga", country: "Tanzania", title: "Representative", image: "/pics/minga.png" },
+  {
+    id: 317,
+    name: "Ally Watson Mwasungile",
+    country: "Tanzania",
+    title: "Secretary General",
+    image: `${CLD}/v1793963661/tanzania_tv7pud.png`,
+  },
+  {
+    id: 318,
+    name: "Luummuno Mukonka",
+    country: "Zambia",
+    title: "Representative",
+    image: `${CLD}/v1794395797/download_tucbyi.jpg`,
+  },
+  { id: 319, name: "Mwape", country: "Zambia", title: "Vice Representative", image: null },
+  {
+    id: 320,
+    name: "Christine Mulochwa",
+    country: "Zambia",
+    title: "Secretary General",
+    image: `${CLD}/v1794395759/download_vc9seg.jpg`,
+  },
+  { id: 321, name: "Felistas Tendayi Chikaura", country: "Zimbabwe", title: "Representative", image: null },
+  { id: 322, name: "Elizabeth Samakande", country: "Zimbabwe", title: "Secretary General", image: null },
 ];
