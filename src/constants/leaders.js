@@ -84,7 +84,7 @@ export const globalExecutive = [
   },
   { id: 24, name: "Njoroge Gitome", title: "Global Secretary of Finance", image: `${CLD}/v1796194664/download_bws40s.jpg` },
   { id: 25, name: "Maureen Commandoes", title: "Department of Finance", image: null },
-  { id: 26, name: "Mihiret Germida", title: "Business & Enterprises", image: "/pics/mihiret.png" },
+  { id: 26, name: "Mihiret Germida", title: "Business & Enterprises", image: `${CLD}/v1796194941/image_2537ee95_x41wp1.jpg` },
   {
     id: 27,
     name: "Prisca Ongonna",
