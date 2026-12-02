@@ -82,7 +82,7 @@ export const globalExecutive = [
     title: "Global Secretary of Partnership and Networking",
     image: `${CLD}/v1779380148/WhatsApp_Image_2026-05-21_at_17.02.29_wxvgj5.jpg`,
   },
-  { id: 24, name: "Njoroge Gitome", title: "Global Secretary of Finance", image: "/pics/prof-njoroge.jpeg" },
+  { id: 24, name: "Njoroge Gitome", title: "Global Secretary of Finance", image: `${CLD}/v1796194664/download_bws40s.jpg` },
   { id: 25, name: "Maureen Commandoes", title: "Department of Finance", image: null },
   { id: 26, name: "Mihiret Germida", title: "Business & Enterprises", image: "/pics/mihiret.png" },
   {
