@@ -1,5 +1,5 @@
 // Structure and order follow the "UPAM National and Global Management System" document.
-// Members without a photo have `image: null` and render without a photo.
+// Members without a photo have `image: null` and render with an initials placeholder.
 
 const CLD = "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto";
 
