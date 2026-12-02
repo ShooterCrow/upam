@@ -89,7 +89,7 @@ export const globalExecutive = [
     id: 27,
     name: "Prisca Ongonna",
     title: "Global Secretary of Media and Communications",
-    image: "/pics/prisca.png",
+    image: `${CLD}/v1796195089/download_ppfvmg.jpg`,
   },
   { id: 28, name: "Peter Wealth", title: "Global Advisor", image: null },
 ];
