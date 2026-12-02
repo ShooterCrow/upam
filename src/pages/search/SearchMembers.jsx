@@ -11,12 +11,13 @@ const TABS = [
 ];
 
 const SearchMembers = () => {
-  const { isLoggedIn } = useAuth();
+  const { isLoggedIn, isAdmin } = useAuth();
   const [activeTab, setActiveTab] = useState('name');
   const [searchTerm, setSearchTerm] = useState('');
   const [debouncedTerm, setDebouncedTerm] = useState('');
   const [showCTAModal, setShowCTAModal] = useState(false);
   const [hasShownModal, setHasShownModal] = useState(false);
+  const [selectedMember, setSelectedMember] = useState(null);
 
   // Debounce search term
   useEffect(() => {
@@ -239,11 +240,18 @@ const SearchMembers = () => {
                               <ArrowRight size={12} className="group-hover/btn:translate-x-1 transition-transform" />
                             </Link>
                           </div>
-                        ) : (
-                          <button className="flex items-center gap-2 text-[10px] font-black text-slate-900 uppercase tracking-widest hover:text-[#EB010C] transition-colors">
+                        ) : isAdmin ? (
+                          <button
+                            onClick={() => setSelectedMember(member)}
+                            className="flex items-center gap-2 text-[10px] font-black text-slate-900 uppercase tracking-widest hover:text-[#EB010C] transition-colors"
+                          >
                             <Eye size={14} />
                             View Brief Profile
                           </button>
+                        ) : (
+                          <span className="text-[9px] font-black text-slate-400 uppercase tracking-widest">
+                            Brief profiles available to admins
+                          </span>
                         )}
                       </div>
                     </div>
@@ -285,6 +293,108 @@ const SearchMembers = () => {
         isOpen={showCTAModal}
         onClose={() => setShowCTAModal(false)}
       />
+      <BriefProfileModal
+        member={selectedMember}
+        onClose={() => setSelectedMember(null)}
+      />
+    </div>
+  );
+};
+
+const BriefProfileModal = ({ member, onClose }) => {
+  useEffect(() => {
+    if (!member) return undefined;
+
+    const handleKeyDown = (event) => {
+      if (event.key === 'Escape') onClose();
+    };
+
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [member, onClose]);
+
+  if (!member) return null;
+
+  const joinedDate = member.joinedAt
+    ? new Date(member.joinedAt).toLocaleDateString()
+    : 'Not available';
+
+  return (
+    <div
+      className="fixed inset-0 z-[110] flex items-center justify-center p-4"
+      role="presentation"
+      onClick={onClose}
+    >
+      <div className="absolute inset-0 bg-slate-900/60 backdrop-blur-sm" />
+      <section
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="brief-profile-title"
+        className="relative w-full max-w-lg bg-white shadow-2xl"
+        onClick={(event) => event.stopPropagation()}
+      >
+        <div className="h-1.5 bg-gradient-to-r from-[#EB010C] via-[#003115] to-[#EB010C]" />
+        <button
+          type="button"
+          onClick={onClose}
+          aria-label="Close brief profile"
+          className="absolute right-4 top-5 text-slate-400 hover:text-slate-900"
+        >
+          <X size={20} />
+        </button>
+
+        <div className="p-6 sm:p-8">
+          <div className="flex items-center gap-4 pr-8">
+            <div className="h-16 w-16 shrink-0 overflow-hidden border border-[#EB010C]/10 bg-[#EB010C]/5 text-[#EB010C] flex items-center justify-center">
+              {member.profilePicture ? (
+                <img
+                  src={member.profilePicture}
+                  alt=""
+                  className="h-full w-full object-cover"
+                />
+              ) : (
+                <User size={30} />
+              )}
+            </div>
+            <div>
+              <p className="text-[10px] font-black uppercase tracking-widest text-[#EB010C]">
+                {member.isVerified ? 'Verified Member' : 'Member'}
+              </p>
+              <h2 id="brief-profile-title" className="mt-1 text-xl font-black text-slate-900">
+                {member.firstName} {member.lastName}
+              </h2>
+            </div>
+          </div>
+
+          <dl className="mt-7 grid grid-cols-1 gap-4 border-y border-slate-100 py-5 sm:grid-cols-2">
+            <div>
+              <dt className="text-[10px] font-black uppercase tracking-widest text-slate-400">Member ID</dt>
+              <dd className="mt-1 text-sm font-bold text-slate-800">{member.memberId || 'Not available'}</dd>
+            </div>
+            <div>
+              <dt className="text-[10px] font-black uppercase tracking-widest text-slate-400">Chapter</dt>
+              <dd className="mt-1 text-sm font-bold text-slate-800">{member.chapter || 'Not available'}</dd>
+            </div>
+            <div>
+              <dt className="text-[10px] font-black uppercase tracking-widest text-slate-400">Region</dt>
+              <dd className="mt-1 text-sm font-bold text-slate-800">{member.region || 'Not available'}</dd>
+            </div>
+            <div>
+              <dt className="text-[10px] font-black uppercase tracking-widest text-slate-400">Joined</dt>
+              <dd className="mt-1 text-sm font-bold text-slate-800">{joinedDate}</dd>
+            </div>
+          </dl>
+
+          <Link
+            to={`/dashboard/all-members/${member._id}`}
+            onClick={onClose}
+            className="mt-6 flex w-full items-center justify-center gap-2 bg-[#003115] px-5 py-3 text-[10px] font-black uppercase tracking-widest text-white transition-colors hover:bg-[#00451d]"
+          >
+            Open Full Member Profile
+            <ArrowRight size={14} />
+          </Link>
+        </div>
+      </section>
     </div>
   );
 };
