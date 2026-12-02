@@ -67,7 +67,7 @@ export const globalExecutive = [
   },
   { id: 17, name: "Godwin Blessings Joseph", title: "Global Secretary of Human Resources", image: null },
   { id: 18, name: "Itodo Daniel", title: "Global Secretary of Integration", image: "/pics/itodo.png" },
-  { id: 19, name: "Sande Kennedy", title: "Tech Support and Digital Asset Controller", image: null },
+  { id: 19, name: "Sande Kennedy", title: "Tech Support and Digital Asset Controller", image: `${CLD}/v1796193545/WhatsApp_Image_2026-12-01_at_11.39.28_amgrud.jpg` },
   { id: 20, name: "Marshal Unduemi", title: "ICT Digital Asset Admin & System Engineer", image: null },
   { id: 21, name: "Larissa Anong", title: "Global Secretary of Agriculture", image: null },
   {
