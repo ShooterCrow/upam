@@ -249,7 +249,7 @@ export const nationalExecutive = [
     title: "Representative",
     image: `${CLD}/v1794395797/download_tucbyi.jpg`,
   },
-  { id: 319, name: "Mwape", country: "Zambia", title: "Vice Representative", image: null },
+  { id: 319, name: "Mwape", country: "Zambia", title: "Vice Representative", image: `${CLD}/v1796193388/WhatsApp_Image_2026-12-01_at_11.39.25_1_km8nzj.jpg` },
   {
     id: 320,
     name: "Christine Mulochwa",
