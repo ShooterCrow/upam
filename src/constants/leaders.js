@@ -195,7 +195,7 @@ export const nationalExecutive = [
     image: `${CLD}/v1794395979/download_hjfe2m.jpg`,
   },
   { id: 306, name: "Fointama Fointama", country: "Cameroon", title: "Representative", image: null },
-  { id: 307, name: "Meron Mamo", country: "Ethiopia", title: "Representative", image: null },
+  { id: 307, name: "Meron Mamo", country: "Ethiopia", title: "Representative", image: `${CLD}/v1796193289/WhatsApp_Image_2026-12-01_at_11.39.25_azd5ls.jpg` },
   {
     id: 308,
     name: "Clement McDonald",
