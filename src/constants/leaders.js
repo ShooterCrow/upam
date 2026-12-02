@@ -74,7 +74,7 @@ export const globalExecutive = [
     id: 22,
     name: "Dr. Titus Orngu",
     title: "Global Secretary of Women, Children & Youth",
-    image: "/pics/titus.png",
+    image: `${CLD}/v1796194432/download_rz6w4j.jpg`,
   },
   {
     id: 23,
