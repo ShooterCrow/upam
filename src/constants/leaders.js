@@ -154,7 +154,7 @@ export const wakandaNewsNetwork = [
   },
   { id: 205, name: "Peace Nwokporo", title: "Reporter", image: null },
   { id: 206, name: "Hamad Rashid", title: "Reporter", image: null },
-  { id: 207, name: "Mohammed Nasir", title: "Management & Editorial", image: null },
+  { id: 207, name: "Mohammed Nasir", title: "Management & Editorial", image: `${CLD}/v1796195282/download_dksq4l.jpg` },
   { id: 208, name: "Wisdom Ugwuegbu", title: "Management & Editorial", image: null },
 ];
 
@@ -249,7 +249,7 @@ export const nationalExecutive = [
     title: "Representative",
     image: `${CLD}/v1794395797/download_tucbyi.jpg`,
   },
-  { id: 319, name: "Mwape", country: "Zambia", title: "Vice Representative", image: `${CLD}/v1796193388/WhatsApp_Image_2026-12-01_at_11.39.25_1_km8nzj.jpg` },
+  { id: 319, name: "Mwape Kalombo", country: "Zambia", title: "Vice Representative", image: `${CLD}/v1796193388/WhatsApp_Image_2026-12-01_at_11.39.25_1_km8nzj.jpg` },
   {
     id: 320,
     name: "Christine Mulochwa",
