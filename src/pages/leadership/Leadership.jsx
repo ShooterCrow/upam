@@ -19,22 +19,12 @@ const imageRevealVariants = {
     })
 };
 
-function getInitials(name) {
-    return name
-        .replace(/^(Dr\.?|Hon\.?|Prof\.?|Mrs?\.?)\s+/i, "")
-        .split(/\s+/)
-        .filter(Boolean)
-        .slice(0, 2)
-        .map((part) => part[0].toUpperCase())
-        .join("");
-}
-
 function ProfileCard({ profile }) {
     return (
         <ScrollReveal direction="up">
             <div className="group flex flex-col gap-4">
-                <div className="relative w-full aspect-[3/4] bg-slate-100 overflow-hidden shadow-sm">
-                    {profile.image ? (
+                {profile.image && (
+                    <div className="relative w-full aspect-[3/4] bg-slate-100 overflow-hidden shadow-sm">
                         <img
                             src={profile.image}
                             alt={profile.name}
@@ -44,16 +34,10 @@ function ProfileCard({ profile }) {
                                 e.target.style.display = "none";
                             }}
                         />
-                    ) : (
-                        <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-slate-100 to-slate-200">
-                            <span className="text-3xl sm:text-4xl font-black text-slate-400 tracking-wider" translate="no">
-                                {getInitials(profile.name)}
-                            </span>
-                        </div>
-                    )}
-                    {/* <div className="absolute inset-0 bg-gradient-to-t from-slate-900/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" /> */}
-                    <div className="absolute bottom-0 left-0 w-1 h-0 bg-[#EB010C] group-hover:h-full transition-all duration-500" />
-                </div>
+                        {/* <div className="absolute inset-0 bg-gradient-to-t from-slate-900/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" /> */}
+                        <div className="absolute bottom-0 left-0 w-1 h-0 bg-[#EB010C] group-hover:h-full transition-all duration-500" />
+                    </div>
+                )}
                 <div className="space-y-1">
                     <h3 className="text-[#555555] font-bold text-sm sm:text-base leading-snug group-hover:text-[#EB010C] transition-colors duration-200" translate="no">
                         {profile.name}

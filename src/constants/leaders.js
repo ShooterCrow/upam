@@ -1,5 +1,5 @@
 // Structure and order follow the "UPAM National and Global Management System" document.
-// Members without a photo have `image: null` and render with an initials placeholder.
+// Members without a photo have `image: null` and render without a photo.
 
 const CLD = "https://res.cloudinary.com/dyy6gisnk/image/upload/f_auto,q_auto";
 
@@ -66,8 +66,8 @@ export const globalExecutive = [
     image: `${CLD}/v1779469978/baaa595454893fe572eb9897f235aaf4aeaf854c_yjdaoa.jpg`,
   },
   { id: 17, name: "Godwin Blessings Joseph", title: "Global Secretary of Human Resources", image: null },
-  { id: 18, name: "Itodo Daniel", title: "Global Secretary of Integration", image: "/pics/itodo.png" },
-  { id: 19, name: "Sande Kennedy", title: "Tech Support and Digital Asset Controller", image: `${CLD}/v1796193545/WhatsApp_Image_2026-12-01_at_11.39.28_amgrud.jpg` },
+  { id: 18, name: "Itodo Daniel", title: "Global Secretary of Integration", image: `${CLD}/v1796193903/download_shg3az.jpg` },
+  { id: 19, name: "Sande Kennedy", title: "Tech Support and Digital Asset Controller", image: `${CLD}/v1796194022/download_vi4bvx.jpg` },
   { id: 20, name: "Marshal Unduemi", title: "ICT Digital Asset Admin & System Engineer", image: null },
   { id: 21, name: "Larissa Anong", title: "Global Secretary of Agriculture", image: null },
   {
